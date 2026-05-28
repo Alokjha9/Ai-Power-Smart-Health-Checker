@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Smart Health & Fitness Recommender</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>AI Powered Smart Health & Fitness Recommender</h1>
+
+    <div class="form-box">
+
+      <input type="number" id="age" placeholder="Enter Age">
+
+      <select id="gender">
+        <option value="">Select Gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+
+      <input type="number" id="height" placeholder="Height (cm)">
+
+      <input type="number" id="weight" placeholder="Weight (kg)">
+
+      <select id="goal">
+        <option value="">Select Goal</option>
+        <option value="weightloss">Weight Loss</option>
+        <option value="musclegain">Muscle Gain</option>
+        <option value="fitness">General Fitness</option>
+      </select>
+
+      <button onclick="generatePlan()">Generate Recommendation</button>
+
+    </div>
+
+    <div class="result-box" id="resultBox">
+
+      <div class="card">
+        <h2>BMI</h2>
+        <p id="bmi"></p>
+      </div>
+
+      <div class="card">
+        <h2>Calories Needed</h2>
+        <p id="calories"></p>
+      </div>
+
+      <div class="card">
+        <h2>Water Intake</h2>
+        <p id="water"></p>
+      </div>
+
+      <div class="card">
+        <h2>Workout Plan</h2>
+        <p id="workout"></p>
+      </div>
+
+      <div class="card">
+        <h2>Diet Recommendation</h2>
+        <p id="diet"></p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
